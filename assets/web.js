@@ -10,7 +10,7 @@ const imagen=(o,px,alt)=>{const i=new Image;i.alt=alt;i.loading='lazy';i.decodin
 async function datos(){
  if(new URLSearchParams(location.search).has('borrador')){const b=await (await import('./borrador.js')).leer().catch(()=>0);
   if(b){for(const [r,f] of Object.entries(b.archivos))locales[r]=URL.createObjectURL(f);const a=el('a','borrador','Vista previa. Volver a editar');a.href='editar/';document.body.append(a);return b.data}}
- return (await fetch('data.json')).json()}
+ return (await fetch('data.json',/[?&]borrador/.test(location.search)?{cache:'reload'}:{})).json()}
 
 const vista=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.remove('espera');vista.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px'});
 
