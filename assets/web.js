@@ -10,7 +10,7 @@ const imagen=(o,px,alt)=>{const i=new Image;i.alt=alt;i.loading='lazy';i.decodin
 async function datos(){
  if(new URLSearchParams(location.search).has('borrador')){const b=await (await import('./borrador.js')).leer().catch(()=>0);
   if(b){for(const [r,f] of Object.entries(b.archivos))locales[r]=URL.createObjectURL(f);const a=el('a','borrador','Vista previa. Volver a editar');a.href='editar/';document.body.append(a);return b.data}}
- return (await fetch('data.json',{cache:'no-cache'})).json()}
+ return (await fetch('data.json')).json()}
 
 const vista=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.remove('espera');vista.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px'});
 
@@ -58,7 +58,7 @@ function portada(){const S=D.sitio,h=$('.nombre');$('.marca').textContent=S.nomb
  const medir=()=>{const W=h.parentElement.clientWidth-2*parseFloat(getComputedStyle(h.parentElement).paddingLeft);const ap=innerHeight<=500&&innerWidth>innerHeight?.55:1;h.style.fontSize='100px';h.style.fontSize=Math.min(100*W*ap/(h.offsetWidth-9),innerHeight*.42)+'px'};
  let aw=0;new ResizeObserver(()=>{if(innerWidth!==aw){aw=innerWidth;medir()}}).observe(raiz);
  const cara=$('.cara'),cab=$('.cabeza'),nz=$('.nariz');
- Promise.all([document.fonts.load('800 100px Anybody'),$('.serio').decode().catch(()=>{})]).then(()=>{medir();requestAnimationFrame(()=>raiz.classList.add('listo'));setTimeout(()=>cara.classList.add('visto'),1100)});
+ document.fonts.load('800 100px Anybody').then(()=>{medir();requestAnimationFrame(()=>raiz.classList.add('listo'));setTimeout(()=>cara.classList.add('visto'),1100)});
  let t;nz.onclick=()=>{navigator.vibrate?.(12);ola();clearTimeout(t);cara.classList.add('visto','rie');t=setTimeout(()=>cara.classList.remove('rie'),2400);if(calma)return;
   nz.animate([{scale:1},{scale:'1.28 .7',offset:.12},{scale:'.86 1.18',offset:.34},{scale:'1.08 .95',offset:.58},{scale:1}],{duration:720,easing:'ease-out'});
   cab.animate([0,-2.2,2,-1.4,1,-.5,0].map((r,i)=>({transform:`rotate(${r}deg) translateY(${i%2?-1.2:0}%)`})),{duration:900,easing:'ease-in-out'});
