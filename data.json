@@ -1,0 +1,239 @@
+{
+ "v": 1,
+ "sitio": {
+  "nombre": "basaltino",
+  "intro": "Dibujo personajes, caras y lo que se me cruce. Un rato a color, otro a lápiz.",
+  "pista": "Apriétale la nariz",
+  "sobre": "Soy basaltino. Dibujo en digital, casi todo en Krita, y tarde o temprano siempre vuelvo a Enri.",
+  "enlaces": [
+   {
+    "texto": "Pinterest",
+    "url": "https://www.pinterest.com/basaltino/"
+   }
+  ]
+ },
+ "secciones": [
+  {
+   "id": "color",
+   "titulo": "Color",
+   "texto": "Los que llegaron hasta el final, con pintura y todo.",
+   "abierta": true,
+   "tema": "claro"
+  },
+  {
+   "id": "enri",
+   "titulo": "Enri",
+   "texto": "Mi personaje. Un bufón en blanco y negro, de nariz redonda y ojos con sueño. En teoría, su trabajo es hacer reír.",
+   "abierta": true,
+   "tema": "negro"
+  },
+  {
+   "id": "sketches",
+   "titulo": "Sketches",
+   "texto": "Lápiz, tinta y líneas que preferí no limpiar.",
+   "abierta": true,
+   "tema": "claro"
+  }
+ ],
+ "obras": [
+  {
+   "id": "tambor",
+   "sec": "color",
+   "titulo": "Tambor",
+   "desc": "Palmas, camisa naranja y un ritmo que casi se oye.",
+   "w": 2400,
+   "h": 1600,
+   "ext": "webp",
+   "c": "#897234",
+   "v": "#d65d33"
+  },
+  {
+   "id": "litwick",
+   "sec": "color",
+   "titulo": "Litwick",
+   "desc": "Una velita contenta. Sí, te está saludando a ti.",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#dfdeef",
+   "v": "#9372c5"
+  },
+  {
+   "id": "coyote",
+   "sec": "color",
+   "titulo": "El Coyote",
+   "desc": "Ese segundo en que ya sabe que se va a caer.",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#7c6c53",
+   "v": "#d8b97c"
+  },
+  {
+   "id": "sombrero",
+   "sec": "color",
+   "titulo": "Sombrero rosa",
+   "desc": "La mitad es pelo. El resto, buena actitud.",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#c2dcec",
+   "v": "#a8d0e7"
+  },
+  {
+   "id": "flequillo",
+   "sec": "color",
+   "titulo": "Detrás del flequillo",
+   "desc": "Tinta suelta y acuarela. Con un ojo le basta.",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#a2a2a3",
+   "v": "#f3dfd8"
+  },
+  {
+   "id": "cuaderno",
+   "sec": "color",
+   "titulo": "Todo a la vez",
+   "desc": "Empezó como una página de caras a lápiz. Después le cayó el color encima y se quedó a vivir.",
+   "w": 1920,
+   "h": 2400,
+   "ext": "webp",
+   "c": "#8d99ac",
+   "antes": "cuaderno-lapiz",
+   "v": "#6d7da7"
+  },
+  {
+   "id": "fresa",
+   "sec": "color",
+   "titulo": "Fresa",
+   "desc": "Lentes oscuros, cero apuro y una fresa en equilibrio.",
+   "w": 2400,
+   "h": 1600,
+   "ext": "webp",
+   "c": "#efc9b3",
+   "v": "#efb94f"
+  },
+  {
+   "id": "wartortle",
+   "sec": "color",
+   "titulo": "Wartortle",
+   "desc": "Raichu sigue al lado, esperando su turno para el color.",
+   "w": 2400,
+   "h": 1600,
+   "ext": "webp",
+   "c": "#b6c2cd",
+   "v": "#3974c5"
+  },
+  {
+   "id": "enri-frente",
+   "sec": "enri",
+   "titulo": "De frente",
+   "desc": "La cara que pone cuando le piden un chiste.",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#d5d5d5"
+  },
+  {
+   "id": "enri-risa",
+   "sec": "enri",
+   "titulo": "Cuando se ríe",
+   "desc": "Pasa poco, así que cuenta doble.",
+   "w": 1075,
+   "h": 1080,
+   "ext": "webp",
+   "c": "#f4f4f4"
+  },
+  {
+   "id": "enri-gorro",
+   "sec": "enri",
+   "titulo": "Con el gorro",
+   "desc": "Cascabeles en todas partes y ninguna gana de sonar.",
+   "w": 1600,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#ededed"
+  },
+  {
+   "id": "enri-dos",
+   "sec": "enri",
+   "titulo": "En compañía",
+   "desc": "Ella vino a divertirse. Él vino.",
+   "w": 2278,
+   "h": 1560,
+   "ext": "webp",
+   "c": "#bcbcbc"
+  },
+  {
+   "id": "enri-perfil",
+   "sec": "enri",
+   "titulo": "De cerca",
+   "desc": "Trazo rápido, mirada lenta.",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#f3f3f3"
+  },
+  {
+   "id": "payasas",
+   "sec": "sketches",
+   "titulo": "Fin de fiesta",
+   "desc": "Dos payasas, un gorro y el maquillaje corrido.",
+   "w": 2400,
+   "h": 1600,
+   "ext": "webp",
+   "c": "#d0d0d0"
+  },
+  {
+   "id": "globo",
+   "sec": "sketches",
+   "titulo": "Globo",
+   "desc": "Un corazón de garabatos, bien atado para que no se vaya.",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#e7e7e7"
+  },
+  {
+   "id": "capucha",
+   "sec": "sketches",
+   "titulo": "Capucha",
+   "desc": "Cientos de líneas para esconder un ojo.",
+   "w": 2048,
+   "h": 2048,
+   "ext": "webp",
+   "c": "#e2e2e2"
+  },
+  {
+   "id": "link",
+   "sec": "sketches",
+   "titulo": "Link",
+   "desc": "Todavía en líneas verdes y ya de mal humor.",
+   "w": 1950,
+   "h": 1775,
+   "ext": "webp",
+   "c": "#eaeeea"
+  },
+  {
+   "id": "sanji",
+   "sec": "sketches",
+   "titulo": "Sanji",
+   "desc": "La ceja en espiral no se negocia.",
+   "w": 2400,
+   "h": 2400,
+   "ext": "webp",
+   "c": "#eeeeee"
+  },
+  {
+   "id": "totodile",
+   "sec": "sketches",
+   "titulo": "Totodile, dos veces",
+   "desc": "Uno posa. El otro saca la lengua.",
+   "w": 2048,
+   "h": 2048,
+   "ext": "webp",
+   "c": "#fafafa"
+  }
+ ]
+}
