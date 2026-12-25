@@ -28,4 +28,6 @@ label.s{display:flex;align-items:center;justify-content:space-between;gap:16px;m
 .f{display:flex;flex-wrap:wrap;gap:8px}.f>*{flex:1 1 auto}.arch{position:relative;overflow:hidden}.arch input{position:absolute;inset:0;opacity:0}.malo{color:#a8201a}
 .par{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:end;border-bottom:1px solid var(--linea);padding-bottom:14px}.par .c{grid-column:1}.par .ic{grid-row:1/3;grid-column:2;align-self:center}
 .entrar{display:grid;gap:18px;padding-top:6vh}.entrar img{width:min(56vw,230px);margin:0 auto -8px}.entrar ol{padding-left:1.3em;display:grid;gap:8px}
+.acc{display:grid;grid-template-columns:1fr 1fr;margin:16px 0}.acc .fuerte{grid-column:1/-1}.qr{width:min(70vw,280px);justify-self:center!important;max-height:none!important;image-rendering:pixelated}.red{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;align-items:end}@media(max-width:480px){.red{grid-template-columns:1fr 1fr}.red .fuerte{grid-column:1/-1}}
+.mini,.h>img{-webkit-touch-callout:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

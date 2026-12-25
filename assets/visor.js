@@ -1,12 +1,12 @@
 // Visor con gestos: pellizcar, doble toque, rueda, arrastre con inercia, deslizar para pasar o cerrar.
-const ICO={x:'M6 6l12 12M18 6 6 18',a:'m14.5 5-7 7 7 7',d:'m9.5 5 7 7-7 7',mas:'M12 6v12M6 12h12',menos:'M6 12h12'};
+const ICO={x:'M6 6l12 12M18 6 6 18',a:'m14.5 5-7 7 7 7',d:'m9.5 5 7 7-7 7',mas:'M12 6v12M6 12h12',menos:'M6 12h12',comp:'M12 15V4M7.5 8 12 3.5 16.5 8M5 13v7h14v-7'};
 const calma=matchMedia('(prefers-reduced-motion:reduce)').matches,lim=(x,a,b)=>Math.max(a,Math.min(b,x)),goma=(d,t)=>d*t*.5/(t+Math.abs(d)*.5);
-export function abrirVisor(lista,i,origen,ruta){
+export function abrirVisor(lista,i,origen,ruta,{t,pie:datos,compartir}){
  const v=document.createElement('div');v.className='visor';v.tabIndex=-1;v.setAttribute('role','dialog');v.setAttribute('aria-modal','true');
- const mk=(t,c)=>{const n=document.createElement(t);n.className=c;return n},fondo=mk('div','fondo'),hoja=mk('div','hoja'),pie=mk('div','vi-pie vi-ui'),tx=document.createElement('div'),h=document.createElement('h3'),p=document.createElement('p'),cs=mk('div','vi-c');
+ const mk=(t,c)=>{const n=document.createElement(t);n.className=c;return n},fondo=mk('div','fondo'),hoja=mk('div','hoja'),pie=mk('div','vi-pie vi-ui'),tx=document.createElement('div'),h=document.createElement('h3'),p=document.createElement('p'),fe=document.createElement('time'),cs=mk('div','vi-c');
  const bt=(k,n,f,c='')=>{const b=mk('button',c);b.ariaLabel=n;b.title=n;b.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICO[k]}"/></svg>`;b.onclick=f;return b};
- tx.append(h,p);cs.append(bt('a','Anterior',()=>pasar(-1),'flecha'),bt('menos','Alejar',()=>zoom(1/1.8)),bt('mas','Acercar',()=>zoom(1.8)),bt('d','Siguiente',()=>pasar(1),'flecha'));pie.append(tx,cs);
- const equis=bt('x','Cerrar',()=>cerrar(),'vi-x vi-ui');v.append(fondo,hoja,equis,pie);document.body.append(v);document.body.classList.add('quieto');
+ tx.append(h,fe,p);cs.append(bt('comp',t('compartir'),()=>compartir(o)),bt('a',t('anterior'),()=>pasar(-1),'flecha'),bt('menos',t('alejar'),()=>zoom(1/1.8)),bt('mas',t('acercar'),()=>zoom(1.8)),bt('d',t('siguiente'),()=>pasar(1),'flecha'));pie.append(tx,cs);
+ const equis=bt('x',t('cerrar'),()=>cerrar(),'vi-x vi-ui');v.append(fondo,hoja,equis,pie);document.body.append(v);document.body.classList.add('quieto');
  const antes=document.activeElement,fuera=[...document.body.children].filter(e=>e!==v);fuera.forEach(e=>e.inert=true);v.focus({preventScroll:true});
  // hoja = tamaño encajado (bw x bh); c = estado actual, m = meta
  let o,bw,bh,W,H,maxS,c={x:0,y:0,s:1},m={x:0,y:0,s:1},vel={x:0,y:0,s:0},f=0,fm=1,run=0,k=.16,muerto=0,tras=null,ult=0;
@@ -19,9 +19,9 @@ export function abrirVisor(lista,i,origen,ruta){
  const encaja=()=>{m.s=lim(m.s,1,maxS);const t=topes(m.s);m.x=lim(m.x,t.x0,t.x1);m.y=lim(m.y,t.y0,t.y1);v.classList.toggle('limpio',m.s>1.05)};
  const zoomEn=(px,py,s,q)=>{s=lim(s,1,maxS);const r=s/m.s;m.x=px-(px-m.x)*r;m.y=py-(py-m.y)*r;m.s=s;encaja();nitida();anda(q)};
  const zoom=r=>zoomEn(W/2,H/2,m.s*r,.14);
- let hi;const nitida=()=>{if(hi||m.s<1.05&&bw*devicePixelRatio<1300)return;hi=new Image;const q=o;hi.src=ruta(o.id,'l',o.ext);const im=hi;im.decode().then(()=>q===o&&hoja.append(im)).catch(()=>{})};
- const poner=()=>{o=lista[i];hi=null;caja();hoja.replaceChildren();hoja.style.background=o.c||'#222';const im=new Image,mini=new Image;mini.src=ruta(o.id,'s',o.ext);im.src=ruta(o.id,'m',o.ext);mini.alt='';im.alt=o.titulo||'Dibujo';hoja.append(mini);im.decode().then(()=>hoja.contains(mini)&&hoja.insertBefore(im,mini.nextSibling)).catch(()=>hoja.append(im));
-  h.textContent=o.titulo||'';p.textContent=o.desc||'';v.setAttribute('aria-label',o.titulo||'Dibujo');vel={x:0,y:0};nitida();
+ let hi;const nitida=()=>{if(hi||o.video||m.s<1.05&&bw*devicePixelRatio<1300)return;hi=new Image;const q=o;hi.src=ruta(o.id,'l',o.ext);const im=hi;im.decode().then(()=>q===o&&hoja.append(im)).catch(()=>{})};
+ const poner=()=>{o=lista[i];const q=datos(o),nom=q.titulo||t('dibujo');hi=null;caja();hoja.replaceChildren();hoja.style.background=o.c||'#222';const im=new Image,mini=new Image;mini.src=ruta(o.id,'s',o.ext);im.src=ruta(o.id,'m',o.ext);mini.alt='';im.alt=nom;hoja.append(mini);im.decode().then(()=>hoja.contains(mini)&&hoja.insertBefore(im,mini.nextSibling)).catch(()=>hoja.insertBefore(im,hoja.querySelector('video')));
+  h.textContent=q.titulo;p.textContent=q.desc;fe.textContent=q.fecha;v.setAttribute('aria-label',nom);if(o.video){const w=document.createElement('video');Object.assign(w,{muted:true,loop:true,playsInline:true,autoplay:true,src:ruta(o.id,'v',o.video)});w.onplaying=()=>w.classList.add('ya');hoja.append(w);w.play().catch(()=>{})}vel={x:0,y:0};nitida();
   for(const d of[1,-1]){const n=lista[(i+d+lista.length)%lista.length];new Image().src=ruta(n.id,'m',n.ext)}};
  const desde=()=>{const e=origen(o.id);if(!e||!e.offsetWidth)return null;const r=e.getBoundingClientRect();return r.bottom<0||r.top>H||e.closest('.cerrada')?null:{x:r.left,y:r.top,s:r.width/bw}};
  let tapado;const tapar=()=>{if(tapado)tapado.style.visibility='';tapado=origen(o.id);if(tapado)tapado.style.visibility='hidden'};
@@ -44,7 +44,7 @@ export function abrirVisor(lista,i,origen,ruta){
  const suelta=e=>{if(!pts.delete(e.pointerId))return;if(pts.size){inicio();return}v.classList.remove('agarra');
   const a=rastro[0],b=rastro.at(-1),dt=a&&e.timeStamp-b.t<70?Math.max(8,b.t-a.t):0,vx=dt?(b.x-a.x)/dt:0,vy=dt?(b.y-a.y)/dt:0;fm=1;
   if(mov<6&&e.type==='pointerup'){const n=e.timeStamp;if(n-toque<300&&Math.hypot(e.clientX-tp.x,e.clientY-tp.y)<30){toque=0;c.s>1.05?(m=centro(),encaja(),anda(.15)):zoomEn(e.clientX,e.clientY,Math.min(maxS,Math.max(2.4,H/bh)),.15)}
-   else{toque=n;tp={x:e.clientX,y:e.clientY};if(!hoja.contains(document.elementFromPoint(tp.x,tp.y))&&e.pointerType==='mouse')cerrar();else if(m.s>1.05)v.classList.toggle('limpio')}return}
+   else{toque=n;tp={x:e.clientX,y:e.clientY};const q=hoja.getBoundingClientRect();if(tp.x<q.left||tp.x>q.right||tp.y<q.top||tp.y>q.bottom)cerrar();else if(m.s>1.05)v.classList.toggle('limpio')}return}
   if(eje==='x'){const dx=c.x-casa.x;if(lista.length>1&&(Math.abs(dx)>W*.24||Math.abs(vx)>.45)&&Math.sign(vx||dx)===Math.sign(dx))return pasar(dx<0?1:-1);m=centro();return anda(.18)}
   if(eje==='y'){if(Math.abs(e.clientY-g.py)>H*.16||Math.abs(vy)>.7)return cerrar();m=centro();return anda(.18)}
   m.x+=vx*190;m.y+=vy*190;if(m.s<1.04)m=centro();encaja();anda(.11)};
