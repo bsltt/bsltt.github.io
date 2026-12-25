@@ -28,7 +28,7 @@ void main(){float m=min(R.x,R.y);vec2 q=u*R/m;float d=9.;for(int i=0;i<${N};i++)
  const e=Math.min(devicePixelRatio,innerWidth<720?1.5:1.25);
  bucle(zona,L,t=>{const dt=Math.min(3,(t-t0)/16.67);t0=t;const [w,h]=L.mide(e),m=Math.min(w,h),W=w/m,H=h/m,q=t/1000,libre=t-uso>2400;
   // sin dedo ni mouse, pasea sola
-  const ox=libre?W*(.5+.4*Math.sin(q*.43)):mx,oy=libre?H*(.42+.33*Math.sin(q*.61+1.3)):my;gr+=((libre?.8:1)-gr)*.05*dt;
+  const ox=libre?W*(.5+.4*Math.sin(q*.43)):mx,oy=libre?H*(.52+.27*Math.sin(q*.61+1.3)):my;gr+=((libre?.8:1)-gr)*.05*dt;
   p.forEach((o,i)=>{const a=i?p[i-1]:{x:ox,y:oy},k=1-Math.pow(1-(i?.34:libre?.035:.2),dt);o.x+=(a.x-o.x)*k;o.y+=(a.y-o.y)*k;P.set([o.x,o.y,(.1-.0088*i)*gr],i*3)});
   L.v('P[0]',3,P);L.f('R',w,h);L.f('T',q);const E=Math.hypot(W,H)*1.9;L.f('E',E);const O=ola?(t-ola)/2300:0;if(O>1)ola=0;L.f('O',O>1?0:Math.max(0,O));L.pinta()});
  return()=>{const r=nariz.getBoundingClientRect(),z=zona.getBoundingClientRect(),m=Math.min(z.width,z.height);L.f('Z',(r.left+r.width/2-z.left)/m,(z.bottom-r.top-r.height/2)/m);ola=performance.now()}}

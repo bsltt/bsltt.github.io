@@ -217,3 +217,4 @@ h2 small{font:500 clamp(1.05rem,2vw,1.6rem)/1 Hanken,sans-serif;letter-spacing:0
 .marco::before{display:none}.marco{isolation:auto}.entra .marco{isolation:isolate}.entra .marco::before{display:block;clip-path:none;transition:transform .9s var(--va) calc(var(--d,0s) + .3s);transform:translateY(-101%)}.pieza.espera .marco::before{clip-path:none;transform:none}
 @media(hover:hover){.cab:hover h2{font-stretch:100%;transform:translateX(.08em) skewX(-5deg)}}h2{transition:transform .5s var(--sale);transform-origin:0 100%}
 .sec:not(.cajon) .caja>div>.grilla:first-child{margin-top:clamp(18px,2.2vw,32px)}
+.portada{height:calc(var(--alto) + var(--cinta)*.5);margin-bottom:calc(var(--cinta)*-.5);padding-bottom:calc(var(--cinta)*.5 + max(18px,env(safe-area-inset-bottom)))}

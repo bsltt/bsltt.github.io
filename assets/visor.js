@@ -12,7 +12,7 @@ export function abrirVisor(lista,i,origen,ruta,{t,pie:datos,compartir}){
  let o,bw,bh,W,H,maxS,c={x:0,y:0,s:1},m={x:0,y:0,s:1},vel={x:0,y:0,s:0},f=0,fm=1,run=0,k=.16,muerto=0,tras=null,ult=0;
  const caja=()=>{W=v.clientWidth;H=v.clientHeight;const mb=W<720?92:96,mt=W<720?68:24,q=Math.min(W/o.w,(H-mb-mt)/o.h);bw=o.w*q;bh=o.h*q;hoja.style.width=bw+'px';hoja.style.height=bh+'px';maxS=Math.max(3,o.w/bw*1.5);casa.x=(W-bw)/2;casa.y=mt+(H-mb-mt-bh)/2};const casa={x:0,y:0};
  const pinta=()=>{hoja.style.transform=`translate3d(${c.x}px,${c.y}px,0) scale(${c.s})`;fondo.style.opacity=f};
- const paso=t=>{if(muerto)return;const dt=Math.min(3,(t-ult)/16.67||1);ult=t;const a=1-Math.pow(1-k,dt);c.x+=(m.x-c.x)*a;c.y+=(m.y-c.y)*a;c.s*=Math.pow(m.s/c.s,a);f+=(fm-f)*(1-Math.pow(.84,dt));
+ const paso=t=>{if(muerto)return;const dt=Math.max(.1,Math.min(3,(t-ult)/16.67||1));ult=t;const a=1-Math.pow(1-k,dt);c.x+=(m.x-c.x)*a;c.y+=(m.y-c.y)*a;c.s*=Math.pow(m.s/c.s,a);f+=(fm-f)*(1-Math.pow(.84,dt));
   if(Math.abs(m.x-c.x)+Math.abs(m.y-c.y)<.08&&Math.abs(m.s/c.s-1)<.0004&&Math.abs(fm-f)<.004){Object.assign(c,m);f=fm;pinta();run=0;const q=tras;tras=null;q?.();return}pinta();requestAnimationFrame(paso)};
  const anda=(q=.16)=>{k=calma?1:q;if(!run){run=1;ult=performance.now();requestAnimationFrame(paso)}};
  const topes=s=>{const w=bw*s,h2=bh*s;return{x0:w>W?W-w:(W-w)/2,x1:w>W?0:(W-w)/2,y0:h2>H?H-h2:s<=1.01?casa.y:(H-h2)/2,y1:h2>H?0:s<=1.01?casa.y:(H-h2)/2}};
