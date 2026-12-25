@@ -3,7 +3,6 @@
  "sitio": {
   "nombre": "basaltino",
   "intro": "Dibujos digitales, fan art y mi personaje, Enri.",
-  "pista": "Apriétale la nariz",
   "sobre": "Soy Basaltino. Dibujo en digital y a veces en tradicional. También soy diseñador, con certificado oficial de Photoshop.",
   "enlaces": [
    {
@@ -16,7 +15,6 @@
    }
   ],
   "intro_en": "Digital drawings, fan art and my character, Enri.",
-  "pista_en": "Squeeze his nose",
   "sobre_en": "I'm Basaltino. I draw digitally and sometimes traditionally. I'm also a designer, officially certified in Photoshop.",
   "aviso": "Esta web sigue en proceso",
   "aviso_en": "This site is still in the works"
@@ -42,7 +40,7 @@
    "titulo": "Fan art",
    "texto": "",
    "abierta": true,
-   "tema": "claro"
+   "tema": "cielo"
   },
   {
    "id": "sketches",
@@ -177,15 +175,27 @@
    "v": "#efb94f"
   },
   {
-   "id": "enri-frente",
-   "sec": "enri",
-   "titulo": "Enri",
+   "id": "fuego",
+   "sec": "color",
+   "titulo": "",
    "desc": "",
-   "fecha": "2026-10",
-   "w": 2000,
-   "h": 2000,
+   "w": 2048,
+   "h": 2048,
    "ext": "webp",
-   "c": "#d5d5d5"
+   "c": "#f8e179",
+   "v": "#f5cb11"
+  },
+  {
+   "id": "enri-cuadros",
+   "sec": "enri",
+   "titulo": "Cuadros",
+   "desc": "",
+   "titulo_en": "Checkers",
+   "w": 961,
+   "h": 680,
+   "ext": "webp",
+   "c": "#7b7b7a",
+   "v": "#acab5d"
   },
   {
    "id": "enri-luna",
@@ -200,16 +210,15 @@
    "c": "#757474"
   },
   {
-   "id": "enri-cuadros",
+   "id": "enri-dos",
    "sec": "enri",
-   "titulo": "Cuadros",
+   "titulo": "",
    "desc": "",
-   "titulo_en": "Checkers",
-   "w": 961,
-   "h": 680,
+   "fecha": "2026-10",
+   "w": 2278,
+   "h": 1560,
    "ext": "webp",
-   "c": "#7b7b7a",
-   "v": "#acab5d"
+   "c": "#bcbcbc"
   },
   {
    "id": "enri-gorro",
@@ -225,6 +234,29 @@
    "proceso": true
   },
   {
+   "id": "enri-risa",
+   "sec": "enri",
+   "titulo": "Riéndose",
+   "desc": "",
+   "titulo_en": "Laughing",
+   "fecha": "2026-11",
+   "w": 1075,
+   "h": 1080,
+   "ext": "webp",
+   "c": "#f4f4f4"
+  },
+  {
+   "id": "enri-perfil",
+   "sec": "enri",
+   "titulo": "",
+   "desc": "",
+   "fecha": "2026-09",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#f3f3f3"
+  },
+  {
    "id": "enri-hoja",
    "sec": "enri",
    "titulo": "Hoja de personaje",
@@ -238,29 +270,6 @@
    "proceso": true
   },
   {
-   "id": "enri-dos",
-   "sec": "enri",
-   "titulo": "",
-   "desc": "",
-   "fecha": "2026-10",
-   "w": 2278,
-   "h": 1560,
-   "ext": "webp",
-   "c": "#bcbcbc"
-  },
-  {
-   "id": "enri-risa",
-   "sec": "enri",
-   "titulo": "Riéndose",
-   "desc": "",
-   "titulo_en": "Laughing",
-   "fecha": "2026-11",
-   "w": 1075,
-   "h": 1080,
-   "ext": "webp",
-   "c": "#f4f4f4"
-  },
-  {
    "id": "enri-boceto",
    "sec": "enri",
    "titulo": "Regalo",
@@ -271,17 +280,6 @@
    "h": 2000,
    "ext": "webp",
    "c": "#b9b9b9"
-  },
-  {
-   "id": "enri-perfil",
-   "sec": "enri",
-   "titulo": "",
-   "desc": "",
-   "fecha": "2026-09",
-   "w": 2000,
-   "h": 2000,
-   "ext": "webp",
-   "c": "#f3f3f3"
   },
   {
    "id": "momo",
@@ -311,6 +309,17 @@
    "c": "#869ecc",
    "v": "#254ab6",
    "video": "mp4"
+  },
+  {
+   "id": "litwicks",
+   "sec": "fanart",
+   "titulo": "Litwicks",
+   "desc": "",
+   "fecha": "2026-09",
+   "w": 960,
+   "h": 540,
+   "ext": "webp",
+   "c": "#7b8487"
   },
   {
    "id": "litwick",
@@ -466,6 +475,17 @@
    "proceso": true
   },
   {
+   "id": "enri-frente",
+   "sec": "cajon",
+   "titulo": "Enri",
+   "desc": "",
+   "fecha": "2026-10",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#d5d5d5"
+  },
+  {
    "id": "pagina",
    "sec": "cajon",
    "titulo": "",
@@ -523,17 +543,6 @@
    "c": "#f8f8f8"
   },
   {
-   "id": "litwicks",
-   "sec": "cajon",
-   "titulo": "",
-   "desc": "",
-   "fecha": "2026-09",
-   "w": 960,
-   "h": 540,
-   "ext": "webp",
-   "c": "#7b8487"
-  },
-  {
    "id": "bufanda",
    "sec": "cajon",
    "titulo": "",
@@ -566,17 +575,6 @@
    "h": 1600,
    "ext": "webp",
    "c": "#eeeeee"
-  },
-  {
-   "id": "fuego",
-   "sec": "cajon",
-   "titulo": "",
-   "desc": "",
-   "w": 2048,
-   "h": 2048,
-   "ext": "webp",
-   "c": "#f8e179",
-   "v": "#f5cb11"
   }
  ]
 }

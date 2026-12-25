@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>basaltino, dibujos</title>
-<meta name="description" content="Dibujos a color, sketches y Enri, el bufón en blanco y negro de basaltino.">
+<meta name="description" content="Dibujos digitales, fan art, sketches y Enri, el personaje de basaltino.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self';img-src 'self' blob: data:;style-src 'self' 'unsafe-inline';media-src 'self' blob:;base-uri 'none';form-action 'none'">
-<meta name="theme-color" content="#f1f1f0">
+<meta name="theme-color" content="#ededec">
 <meta property="og:title" content="basaltino, dibujos">
 <meta property="og:description" content="Dibujos a color, sketches y Enri.">
 <meta property="og:type" content="website">
@@ -18,8 +18,7 @@
 <link rel="alternate" hreflang="x-default" href="https://bsltt.github.io/">
 <link rel="icon" href="assets/icono.png">
 <link rel="apple-touch-icon" href="assets/icono.png">
-<link rel="preload" href="assets/anybody.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/enri-serio.webp" as="image" fetchpriority="high">
+<link rel="preload" href="assets/dela.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="data.json" as="fetch" crossorigin>
 <link rel="modulepreload" href="assets/visor.js">
 <link rel="modulepreload" href="assets/grilla.js">
@@ -29,24 +28,19 @@
 </head>
 <body>
 <a class="saltar" href="#obras">Ir a los dibujos</a>
-<nav class="nav" aria-label="Secciones"><a class="marca" href="#inicio"></a><div class="nav-l"></div><button class="idioma"></button><button class="compartir" ><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M5 13v7h14v-7"/></svg></button><button class="invertir" aria-label="Invertir colores" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5a9.5 9.5 0 0 1 0 19Z" fill="currentColor"/></svg></button></nav>
+<nav class="nav" aria-label="Secciones"><a class="marca" href="#inicio"></a><div class="nav-l"></div><button class="idioma"></button><button class="compartir" ><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M5 13v7h14v-7"/></svg></button></nav>
 <main>
   <header class="portada" id="inicio">
-    <div class="cara">
-      <div class="cabeza">
-        <img class="serio" src="assets/enri-serio.webp" width="1200" height="1200" alt="Enri, un bufón de nariz negra, mirándote sin ganas" fetchpriority="high">
-        <img class="risa" src="assets/enri-risa.webp" width="1200" height="1200" alt="" decoding="async" fetchpriority="low">
-      </div>
-      <button class="nariz" aria-label="Apretar la nariz de Enri"><img src="assets/nariz.webp" width="300" height="300" alt="" draggable="false"></button>
-    </div>
+    <img class="capa" src="assets/prado.webp" srcset="assets/prado-m.webp 1000w,assets/prado.webp 1920w" sizes="max(100vw,120svh)" width="1920" height="1080" alt="" fetchpriority="high">
     <h1 class="nombre"></h1>
-    <div class="pie-portada"><p class="intro"></p><p class="pista"></p></div>
+    <picture><source media="(max-width:720px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img class="capa frente" src="assets/prado-frente.webp" width="1920" height="1080" alt=""></picture>
+    <p class="letrero"></p>
   </header>
-  <div class="cintas"><p></p></div>
-  <div id="obras"><div class="orden" role="group" data-m="mejor"></div><div id="lista"></div></div>
+  <div class="entrada"><p class="intro"></p><div class="orden" role="group" data-m="mejor"></div></div>
+  <div id="obras"><div id="lista"></div></div>
 </main>
-<footer class="fin" id="sobre"><p class="sobre"></p><div><ul class="enlaces"></ul><button class="boton compartir"></button></div></footer>
-<div class="cierre"></div><div class="voz" role="status"></div>
+<footer class="cierre" id="sobre"><img src="assets/canal.webp" width="1801" height="2400" alt="" loading="lazy" decoding="async"><div class="fin"><p class="sobre"></p><div><ul class="enlaces"></ul><button class="boton compartir"></button></div></div></footer>
+<div class="voz" role="status"></div>
 <noscript><p style="padding:2rem">Esta galería necesita JavaScript. This gallery needs JavaScript.</p></noscript>
 </body>
 </html>
