@@ -23,12 +23,12 @@ export function abrirVisor(lista,i,origen,ruta,{t,pie:datos,compartir}){
  const poner=()=>{o=lista[i];const q=datos(o),nom=q.titulo||t('dibujo');hi=null;caja();hoja.replaceChildren();hoja.style.background=o.c||'#222';const im=new Image,mini=new Image;mini.src=ruta(o.id,'s',o.ext);im.src=ruta(o.id,'m',o.ext);mini.alt='';im.alt=nom;hoja.append(mini);im.decode().then(()=>hoja.contains(mini)&&hoja.insertBefore(im,mini.nextSibling)).catch(()=>hoja.insertBefore(im,hoja.querySelector('video')));
   h.textContent=q.titulo;p.textContent=q.desc;fe.textContent=q.fecha;v.setAttribute('aria-label',nom);if(o.video){const w=document.createElement('video');Object.assign(w,{muted:true,loop:true,playsInline:true,autoplay:true,src:ruta(o.id,'v',o.video)});w.onplaying=()=>w.classList.add('ya');hoja.append(w);w.play().catch(()=>{})}vel={x:0,y:0};nitida();
   for(const d of[1,-1]){const n=lista[(i+d+lista.length)%lista.length];new Image().src=ruta(n.id,'m',n.ext)}};
- const desde=()=>{const e=origen(o.id);if(!e||!e.offsetWidth)return null;const r=e.getBoundingClientRect();return r.bottom<0||r.top>H||e.closest('.cerrada')?null:{x:r.left,y:r.top,s:r.width/bw}};
+ const desde=()=>{const e=origen(o.id);if(!e||!e.offsetWidth)return null;const r=e.getBoundingClientRect();return r.bottom<0||r.top>H||r.right<0||r.left>W||e.closest('.cerrada')?null:{x:r.left,y:r.top,s:r.width/bw}};
  let tapado;const tapar=()=>{if(tapado)tapado.style.visibility='';tapado=origen(o.id);if(tapado)tapado.style.visibility='hidden'};
  const centro=()=>({x:casa.x,y:casa.y,s:1});
  function pasar(d){if(lista.length<2||tras||cerrando)return;fm=1;m={x:d>0?-bw-60:W+60,y:m.s>1?c.y:casa.y,s:m.s};v.classList.remove('limpio');tras=()=>{i=(i+d+lista.length)%lista.length;poner();tapar();c={x:d>0?W+40:-bw-40,y:casa.y,s:1};m=centro();pinta();anda(.17)};anda(.3)}
  let cerrando=0;function cerrar(atras){if(cerrando)return;cerrando=1;removeEventListener('popstate',pop);if(!atras&&history.state?.visor)history.back();v.classList.remove('dentro');
-  const e=origen(o.id);if(e){const r=e.getBoundingClientRect();if(!e.closest('.cerrada')&&(r.bottom<60||r.top>H-60))e.scrollIntoView({block:'center',behavior:'instant'})}
+  const e=origen(o.id);if(e){const r=e.getBoundingClientRect();if(!e.closest('.cerrada')&&(r.bottom<60||r.top>H-60||r.right<60||r.left>W-60))e.scrollIntoView({block:'center',inline:'center',behavior:'instant'})}
   m=desde()||{x:casa.x,y:H+40,s:.9};fm=0;tras=()=>{muerto=1;ro.disconnect();if(tapado)tapado.style.visibility='';v.remove();document.body.classList.remove('quieto');fuera.forEach(e=>e.inert=false);(origen(o.id)||antes)?.focus?.({preventScroll:true})};anda(.2)}
  const pop=()=>cerrar(true);
  // gestos

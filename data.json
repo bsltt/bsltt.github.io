@@ -2,8 +2,8 @@
  "v": 2,
  "sitio": {
   "nombre": "basaltino",
-  "intro": "Dibujos digitales, fan art y mi personaje, Enri.",
-  "sobre": "Soy Basaltino. Dibujo en digital y a veces en tradicional. También soy diseñador, con certificado oficial de Photoshop.",
+  "intro": "Ilustración, fan art y diseño. Y Enri, mi personaje.",
+  "sobre": "Soy Basaltino. Dibujo en digital y a veces en tradicional. También soy diseñador certificado en Photoshop y sé lo básico de 3D en Maya.",
   "enlaces": [
    {
     "texto": "Pinterest",
@@ -14,18 +14,30 @@
     "url": "https://github.com/bsltt"
    }
   ],
-  "intro_en": "Digital drawings, fan art and my character, Enri.",
-  "sobre_en": "I'm Basaltino. I draw digitally and sometimes traditionally. I'm also a designer, officially certified in Photoshop.",
+  "intro_en": "Illustration, fan art and design. And Enri, my character.",
+  "sobre_en": "I'm Basaltino. I draw digitally and sometimes traditionally. I'm also a certified Photoshop designer and know the basics of 3D in Maya.",
   "aviso": "Esta web sigue en proceso",
-  "aviso_en": "This site is still in the works"
+  "aviso_en": "This site is still in the works",
+  "comisiones": "Comisiones: pronto",
+  "comisiones_en": "Commissions: soon",
+  "equipo": "Krita, Clip Studio Paint, Photoshop, Maya y una Huion Kamvas 16 Pro V2.",
+  "equipo_en": "Krita, Clip Studio Paint, Photoshop, Maya and a Huion Kamvas 16 Pro V2."
  },
  "secciones": [
   {
    "id": "color",
-   "titulo": "Color",
+   "titulo": "Ilustración",
    "texto": "",
    "abierta": true,
-   "tema": "claro"
+   "tema": "claro",
+   "titulo_en": "Illustration"
+  },
+  {
+   "id": "fanart",
+   "titulo": "Fan art",
+   "texto": "",
+   "abierta": true,
+   "tema": "cielo"
   },
   {
    "id": "enri",
@@ -36,18 +48,29 @@
    "tema": "negro"
   },
   {
-   "id": "fanart",
-   "titulo": "Fan art",
+   "id": "diseno",
+   "titulo": "Diseño",
+   "titulo_en": "Design",
    "texto": "",
    "abierta": true,
-   "tema": "cielo"
+   "tema": "claro",
+   "certs": [
+    {
+     "titulo": "Adobe Certified Professional",
+     "texto": "Visual Design Using Adobe Photoshop. Emitido por Adobe en enero de 2026, vigente hasta enero de 2031.",
+     "texto_en": "Visual Design Using Adobe Photoshop. Issued by Adobe in January 2026, valid until January 2031.",
+     "img": "assets/insignia-ps.webp",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "sketches",
-   "titulo": "Sketches",
+   "titulo": "Bocetos",
    "texto": "",
    "abierta": true,
-   "tema": "claro"
+   "tema": "claro",
+   "titulo_en": "Sketches"
   },
   {
    "id": "cajon",
@@ -71,7 +94,9 @@
    "h": 1600,
    "ext": "webp",
    "c": "#897234",
-   "v": "#d65d33"
+   "v": "#d65d33",
+   "portada": true,
+   "foco": "70% 40%"
   },
   {
    "id": "ventana",
@@ -83,6 +108,19 @@
    "ext": "webp",
    "c": "#82745a",
    "v": "#baa972"
+  },
+  {
+   "id": "prado",
+   "sec": "color",
+   "titulo": "Corriendo",
+   "desc": "",
+   "titulo_en": "Running",
+   "w": 1920,
+   "h": 1080,
+   "ext": "webp",
+   "c": "#69916a",
+   "v": "#498639",
+   "portada": true
   },
   {
    "id": "canal",
@@ -98,31 +136,15 @@
    "v": "#806c52"
   },
   {
-   "id": "cuaderno",
+   "id": "creepers",
    "sec": "color",
-   "titulo": "Página a lápiz",
-   "desc": "Primero a lápiz, después color.",
-   "titulo_en": "Pencil page",
-   "desc_en": "Pencil first, color after.",
-   "fecha": "2026-11",
-   "w": 1920,
-   "h": 2400,
-   "ext": "webp",
-   "c": "#8d99ac",
-   "v": "#6d7da7",
-   "antes": "cuaderno-lapiz"
-  },
-  {
-   "id": "prado",
-   "sec": "color",
-   "titulo": "Corriendo",
+   "titulo": "Creepers",
    "desc": "",
-   "titulo_en": "Running",
-   "w": 1920,
-   "h": 1080,
+   "w": 2400,
+   "h": 1697,
    "ext": "webp",
-   "c": "#69916a",
-   "v": "#498639"
+   "c": "#a4b289",
+   "v": "#84ea65"
   },
   {
    "id": "nenufares",
@@ -139,29 +161,6 @@
    "v": "#718c2e"
   },
   {
-   "id": "flequillo",
-   "sec": "color",
-   "titulo": "",
-   "desc": "",
-   "fecha": "2026-09",
-   "w": 2000,
-   "h": 2000,
-   "ext": "webp",
-   "c": "#a2a2a3",
-   "v": "#f3dfd8"
-  },
-  {
-   "id": "creepers",
-   "sec": "color",
-   "titulo": "Creepers",
-   "desc": "",
-   "w": 2400,
-   "h": 1697,
-   "ext": "webp",
-   "c": "#a4b289",
-   "v": "#84ea65"
-  },
-  {
    "id": "fresa",
    "sec": "color",
    "titulo": "Fresa",
@@ -175,6 +174,18 @@
    "v": "#efb94f"
   },
   {
+   "id": "flequillo",
+   "sec": "color",
+   "titulo": "",
+   "desc": "",
+   "fecha": "2026-09",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#a2a2a3",
+   "v": "#f3dfd8"
+  },
+  {
    "id": "fuego",
    "sec": "color",
    "titulo": "",
@@ -184,6 +195,123 @@
    "ext": "webp",
    "c": "#f8e179",
    "v": "#f5cb11"
+  },
+  {
+   "id": "pauline",
+   "sec": "fanart",
+   "titulo": "Pauline",
+   "desc": "",
+   "w": 2400,
+   "h": 1585,
+   "ext": "webp",
+   "c": "#8f5e4d",
+   "v": "#c3a40d",
+   "portada": true,
+   "foco": "30% 30%"
+  },
+  {
+   "id": "marios",
+   "sec": "fanart",
+   "titulo": "Marios",
+   "desc": "Solo línea. Nunca le puse color.",
+   "desc_en": "Line only. I never got to the color.",
+   "w": 2000,
+   "h": 733,
+   "ext": "webp",
+   "c": "#5f5f5f",
+   "portada": true,
+   "foco": "52% 50%"
+  },
+  {
+   "id": "momo",
+   "sec": "fanart",
+   "titulo": "Momo",
+   "desc": "De Dandadan.",
+   "desc_en": "From Dandadan.",
+   "fecha": "2026-06",
+   "aprox": true,
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#9f8b67",
+   "v": "#c77450"
+  },
+  {
+   "id": "wartortle",
+   "sec": "fanart",
+   "titulo": "Wartortle",
+   "desc": "",
+   "fecha": "2026-11",
+   "w": 2400,
+   "h": 1600,
+   "ext": "webp",
+   "c": "#b6c2cd",
+   "v": "#3974c5",
+   "proceso": true
+  },
+  {
+   "id": "okarun",
+   "sec": "fanart",
+   "titulo": "Okarun",
+   "desc": "De Dandadan, animado.",
+   "desc_en": "From Dandadan, animated.",
+   "fecha": "2026-06",
+   "aprox": true,
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#869ecc",
+   "v": "#254ab6",
+   "video": "mp4"
+  },
+  {
+   "id": "litwicks",
+   "sec": "fanart",
+   "titulo": "Litwicks",
+   "desc": "",
+   "fecha": "2026-09",
+   "w": 960,
+   "h": 540,
+   "ext": "webp",
+   "c": "#7b8487"
+  },
+  {
+   "id": "coyote",
+   "sec": "fanart",
+   "titulo": "El Coyote",
+   "desc": "",
+   "titulo_en": "Wile E. Coyote",
+   "fecha": "2026-09",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#7c6c53",
+   "v": "#d8b97c"
+  },
+  {
+   "id": "litwick",
+   "sec": "fanart",
+   "titulo": "Litwick",
+   "desc": "",
+   "fecha": "2026-09",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#dfdeef",
+   "v": "#9372c5"
+  },
+  {
+   "id": "sombrero",
+   "sec": "fanart",
+   "titulo": "Hattrem",
+   "desc": "",
+   "fecha": "2026-11",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#c2dcec",
+   "v": "#a8d0e7",
+   "proceso": true
   },
   {
    "id": "enri-cuadros",
@@ -246,17 +374,6 @@
    "c": "#f4f4f4"
   },
   {
-   "id": "enri-perfil",
-   "sec": "enri",
-   "titulo": "",
-   "desc": "",
-   "fecha": "2026-09",
-   "w": 2000,
-   "h": 2000,
-   "ext": "webp",
-   "c": "#f3f3f3"
-  },
-  {
    "id": "enri-hoja",
    "sec": "enri",
    "titulo": "Hoja de personaje",
@@ -268,6 +385,17 @@
    "c": "#fbddc1",
    "v": "#fcdec1",
    "proceso": true
+  },
+  {
+   "id": "enri-perfil",
+   "sec": "enri",
+   "titulo": "",
+   "desc": "",
+   "fecha": "2026-09",
+   "w": 2000,
+   "h": 2000,
+   "ext": "webp",
+   "c": "#f3f3f3"
   },
   {
    "id": "enri-boceto",
@@ -282,99 +410,23 @@
    "c": "#b9b9b9"
   },
   {
-   "id": "momo",
-   "sec": "fanart",
-   "titulo": "Momo",
-   "desc": "De Dandadan.",
-   "desc_en": "From Dandadan.",
-   "fecha": "2026-06",
-   "aprox": true,
-   "w": 2000,
-   "h": 2000,
-   "ext": "webp",
-   "c": "#9f8b67",
-   "v": "#c77450"
-  },
-  {
-   "id": "okarun",
-   "sec": "fanart",
-   "titulo": "Okarun",
-   "desc": "De Dandadan, animado.",
-   "desc_en": "From Dandadan, animated.",
-   "fecha": "2026-06",
-   "aprox": true,
-   "w": 2000,
-   "h": 2000,
-   "ext": "webp",
-   "c": "#869ecc",
-   "v": "#254ab6",
-   "video": "mp4"
-  },
-  {
-   "id": "litwicks",
-   "sec": "fanart",
-   "titulo": "Litwicks",
-   "desc": "",
-   "fecha": "2026-09",
-   "w": 960,
-   "h": 540,
-   "ext": "webp",
-   "c": "#7b8487"
-  },
-  {
-   "id": "litwick",
-   "sec": "fanart",
-   "titulo": "Litwick",
-   "desc": "",
-   "fecha": "2026-09",
-   "w": 2000,
-   "h": 2000,
-   "ext": "webp",
-   "c": "#dfdeef",
-   "v": "#9372c5"
-  },
-  {
-   "id": "wartortle",
-   "sec": "fanart",
-   "titulo": "Wartortle",
-   "desc": "",
+   "id": "cuaderno",
+   "sec": "diseno",
+   "titulo": "Página a lápiz",
+   "desc": "Primero a lápiz, después color.",
+   "titulo_en": "Pencil page",
+   "desc_en": "Pencil first, color after.",
    "fecha": "2026-11",
-   "w": 2400,
-   "h": 1600,
+   "w": 1920,
+   "h": 2400,
    "ext": "webp",
-   "c": "#b6c2cd",
-   "v": "#3974c5",
-   "proceso": true
-  },
-  {
-   "id": "coyote",
-   "sec": "fanart",
-   "titulo": "El Coyote",
-   "desc": "",
-   "titulo_en": "Wile E. Coyote",
-   "fecha": "2026-09",
-   "w": 2000,
-   "h": 2000,
-   "ext": "webp",
-   "c": "#7c6c53",
-   "v": "#d8b97c"
-  },
-  {
-   "id": "sombrero",
-   "sec": "fanart",
-   "titulo": "Hattrem",
-   "desc": "",
-   "fecha": "2026-11",
-   "w": 2000,
-   "h": 2000,
-   "ext": "webp",
-   "c": "#c2dcec",
-   "v": "#a8d0e7",
-   "proceso": true
+   "c": "#8d99ac",
+   "v": "#6d7da7",
+   "antes": "cuaderno-lapiz"
   },
   {
    "id": "luffy",
-   "sec": "fanart",
+   "sec": "diseno",
    "titulo": "Luffy",
    "desc": "Gear 5.",
    "w": 2400,
@@ -383,15 +435,17 @@
    "c": "#bbb3b6"
   },
   {
-   "id": "pauline",
-   "sec": "fanart",
-   "titulo": "Pauline",
-   "desc": "",
-   "w": 2400,
-   "h": 1585,
+   "id": "sora",
+   "sec": "diseno",
+   "titulo": "Sora en el cielo",
+   "titulo_en": "Sora in the sky",
+   "desc": "Composición en Photoshop. El dibujo de Sora es arte oficial de Kingdom Hearts.",
+   "desc_en": "Photoshop composition. The Sora drawing is official Kingdom Hearts art.",
+   "fecha": "2026-10",
+   "w": 1920,
+   "h": 1080,
    "ext": "webp",
-   "c": "#8f5e4d",
-   "v": "#c3a40d"
+   "c": "#5293ca"
   },
   {
    "id": "payasas",
@@ -419,6 +473,17 @@
    "c": "#828282"
   },
   {
+   "id": "link",
+   "sec": "sketches",
+   "titulo": "Link",
+   "desc": "",
+   "fecha": "2026-09",
+   "w": 1950,
+   "h": 1775,
+   "ext": "webp",
+   "c": "#eaeeea"
+  },
+  {
    "id": "globo",
    "sec": "sketches",
    "titulo": "",
@@ -439,17 +504,6 @@
    "h": 2048,
    "ext": "webp",
    "c": "#e2e2e2"
-  },
-  {
-   "id": "link",
-   "sec": "sketches",
-   "titulo": "Link",
-   "desc": "",
-   "fecha": "2026-09",
-   "w": 1950,
-   "h": 1775,
-   "ext": "webp",
-   "c": "#eaeeea"
   },
   {
    "id": "sanji",
