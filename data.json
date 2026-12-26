@@ -340,7 +340,10 @@
    "w": 2278,
    "h": 1560,
    "ext": "webp",
-   "c": "#bcbcbc"
+   "c": "#bcbcbc",
+   "grande": true,
+   "portada": true,
+   "proceso": true
   },
   {
    "id": "enri-gorro",
@@ -624,5 +627,6 @@
    "ext": "webp",
    "c": "#eeeeee"
   }
- ]
+ ],
+ "rev": 1798255117818
 }
