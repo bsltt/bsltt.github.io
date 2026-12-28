@@ -1,0 +1,22 @@
+@font-face{font-family:Hanken;src:url(../assets/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Dela;src:url(../assets/dela.woff2) format("woff2");font-display:swap}
+html,body{margin:0;height:100%;background:#0e1630;color:#fbf5e0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;font:500 1rem/1.4 Hanken,system-ui,sans-serif}
+#c{position:fixed;left:0;top:0;image-rendering:pixelated}
+button,#salir{font:inherit;color:#15201a;background:#fbf5e0;border:0;min-height:44px;padding:0 16px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+:focus-visible{outline:3px solid #ffd23e;outline-offset:2px}
+#salir,#b{position:fixed;top:calc(14px + env(safe-area-inset-top));z-index:2}
+#salir{left:calc(14px + env(safe-area-inset-left))}#b{right:calc(14px + env(safe-area-inset-right))}
+#h{position:fixed;left:16px;right:16px;bottom:calc(20px + env(safe-area-inset-bottom));text-align:center;text-shadow:0 1px 2px #0a0f26,0 0 10px #0a0f26;pointer-events:none;transition:opacity .6s}
+#ver{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));translate:-50% 0;background:#ffd23e;font-weight:700;max-width:calc(100vw - 32px);z-index:2;animation:sube .28s cubic-bezier(.2,.8,.2,1)}
+[hidden]{display:none!important}
+@keyframes sube{from{opacity:0;translate:-50% 10px}}
+#velo{position:fixed;inset:0;z-index:1;background:#0e1630;display:grid;place-items:center;transition:opacity .9s;pointer-events:none}#velo.ya{opacity:0}
+#velo p{font:400 clamp(1.4rem,5vw,2.4rem)/1.2 Dela,Impact,sans-serif;margin:0;padding:0 20px;text-align:center}
+#g{border:0;margin:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0a0f26f2;color:inherit}
+#g[open]{display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;animation:abre .25s ease-out}
+@keyframes abre{from{opacity:0}}
+#g img{width:100%;height:100%;object-fit:contain;padding:calc(70px + env(safe-area-inset-top)) 16px 0;box-sizing:border-box}
+#g p{margin:0;padding:14px 16px calc(18px + env(safe-area-inset-bottom));font-weight:600;min-height:1.4em}
+#g button{position:fixed;top:calc(14px + env(safe-area-inset-top));right:calc(14px + env(safe-area-inset-right))}
+noscript p{position:fixed;inset:auto 0 50%;text-align:center}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

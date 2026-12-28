@@ -3,8 +3,8 @@ const $=(q,e=document)=>e.querySelector(q),el=(t,c,x)=>{const n=document.createE
 const calma=matchMedia('(prefers-reduced-motion:reduce)').matches,raiz=document.documentElement;
 let D,locales={},L='es',textos=[];
 // textos de la interfaz; lo que escribe el artista vive en data.json (campo y campo_en)
-const T={es:{dibujos:'dibujos',saltar:'Ir a los dibujos',menu:'Secciones',ver:'Ver en grande',verX:x=>`Ver ${x||'dibujo'} en grande`,lapiz:'a lápiz',color:'a color',telon:'Pasar del lápiz al color',mejor:'Lo mejor',fecha:'Por fecha',orden:'Orden',antes:'o antes',nada:'Sin fecha',otro:'Read in English',ab:'EN',borrador:'Vista previa. Volver a editar',anterior:'Anterior',siguiente:'Siguiente',alejar:'Alejar',acercar:'Acercar',cerrar:'Cerrar',dibujo:'Dibujo',sint:'Sin título',proceso:'Sin terminar',compartir:'Compartir',copiado:'Enlace copiado',portada:x=>`Portada: ${x}`,verificar:'Verificar en Credly'},
- en:{dibujos:'drawings',saltar:'Skip to the drawings',menu:'Sections',ver:'View larger',verX:x=>`View ${x||'drawing'} larger`,lapiz:'in pencil',color:'in color',telon:'Slide from pencil to color',mejor:'The best',fecha:'By date',orden:'Order',antes:'or earlier',nada:'No date',otro:'Leer en español',ab:'ES',borrador:'Preview. Back to editing',anterior:'Previous',siguiente:'Next',alejar:'Zoom out',acercar:'Zoom in',cerrar:'Close',dibujo:'Drawing',sint:'Untitled',proceso:'Unfinished',compartir:'Share',copiado:'Link copied',portada:x=>`Cover: ${x}`,verificar:'Verify on Credly'}};
+const T={es:{dibujos:'dibujos',saltar:'Ir a los dibujos',menu:'Secciones',ver:'Ver en grande',verX:x=>`Ver ${x||'dibujo'} en grande`,lapiz:'a lápiz',color:'a color',telon:'Pasar del lápiz al color',mejor:'Lo mejor',fecha:'Por fecha',orden:'Orden',antes:'o antes',nada:'Sin fecha',otro:'Read in English',ab:'EN',borrador:'Vista previa. Volver a editar',anterior:'Anterior',siguiente:'Siguiente',alejar:'Alejar',acercar:'Acercar',cerrar:'Cerrar',dibujo:'Dibujo',sint:'Sin título',proceso:'Sin terminar',compartir:'Compartir',copiado:'Enlace copiado',portada:x=>`Portada: ${x}`,verificar:'Verificar en Credly',claro:'El claro',claroT:'Camina entre mis dibujos'},
+ en:{dibujos:'drawings',saltar:'Skip to the drawings',menu:'Sections',ver:'View larger',verX:x=>`View ${x||'drawing'} larger`,lapiz:'in pencil',color:'in color',telon:'Slide from pencil to color',mejor:'The best',fecha:'By date',orden:'Order',antes:'or earlier',nada:'No date',otro:'Leer en español',ab:'ES',borrador:'Preview. Back to editing',anterior:'Previous',siguiente:'Next',alejar:'Zoom out',acercar:'Zoom in',cerrar:'Close',dibujo:'Drawing',sint:'Untitled',proceso:'Unfinished',compartir:'Share',copiado:'Link copied',portada:x=>`Cover: ${x}`,verificar:'Verify on Credly',claro:'The clearing',claroT:'Walk among my drawings'}};
 const t=(k,...a)=>typeof T[L][k]==='function'?T[L][k](...a):T[L][k],tx=(o,k)=>L==='en'&&o[k+'_en']||o[k]||'';
 const di=(n,f)=>{textos.push([n,f]);f(n);return n},letra=(e,c,f)=>di(el(e,c),n=>n.textContent=f());
 const mes=(o,m='short')=>{if(!/^\d{4}(-\d\d)?$/.test(o.fecha||''))return'';const [a,b]=o.fecha.split('-'),x=b?new Intl.DateTimeFormat(L,{month:m,year:'numeric'}).format(new Date(a,b-1,2)).replace(' de ',' ').replace('.',''):a;return o.aprox?`${x} ${t('antes')}`:x};
@@ -86,9 +86,11 @@ function menu(){const m=$('.nav-l');for(const s of D.secciones)if(!s.cajon&&D.ob
  let r;new ResizeObserver(()=>{clearTimeout(r);r=setTimeout(()=>{const z=$('#lista'),a=fotoDe(z);cajas.forEach(c=>acomodar(...c));viaja(z,a)},70)}).observe($('#lista'));
  const v=$('.orden');di(v,n=>n.setAttribute('aria-label',t('orden')));for(const k of['mejor','fecha']){const b=letra('button','',()=>t(k));b.dataset.m=k;b.setAttribute('aria-pressed',k===modo);b.onclick=()=>vistaA(k);v.append(b)}
  v.hidden=!D.obras.some(o=>o.fecha&&!o.oculta)}
+// el claro: el lugar en pixel art; el video solo carga al verse
+function claro(){const n=$('.claro-b'),v=$('video',n),a=letra('a','',()=>t('claro'));a.href='#claro';$('.nav-l').append(a);di($('b',n),n=>n.textContent=t('claro'));di($('i',n),n=>n.textContent=t('claroT'));if(!calma)new IntersectionObserver(([e])=>{if(e.isIntersecting){v.src||='assets/claro.mp4';v.play().catch(()=>{})}else v.pause()},{threshold:.15}).observe(n)}
 function vistaA(k,ya){if(k===modo)return;modo=k;$('.orden').dataset.m=k;for(const b of $('.orden').children)b.setAttribute('aria-pressed',b.dataset.m===k);document.querySelectorAll('.nav-l .aqui').forEach(a=>a.classList.remove('aqui'));const z=$('#lista');
  if(ya||calma)return secciones();const a=fotoDe(z);secciones();viaja(z,a)}
-// letrero de web en proceso, pintado sobre el prado
+// letrero de web en proceso, pintado sobre la portada
 function letrero(){const n=$('.letrero');if(!D.sitio.aviso)return n.remove();di(n,n=>n.textContent=tx(D.sitio,'aviso'))}
 function idioma(){const b=$('.idioma'),pon=x=>{L=x;raiz.lang=x;document.title=`${D.sitio.nombre}, ${t('dibujos')}`;textos=textos.filter(([n])=>n.isConnected);for(const [n,f] of textos)f(n)};
  di(b,n=>{n.textContent=t('ab');n.setAttribute('aria-label',t('otro'));n.title=t('otro')});di($('.saltar'),n=>n.textContent=t('saltar'));di($('.nav'),n=>n.setAttribute('aria-label',t('menu')));for(const b of document.querySelectorAll('.compartir')){di(b,n=>{n.setAttribute('aria-label',t('compartir'));if(!n.querySelector('svg'))n.textContent=t('compartir')});b.onclick=()=>compartir()}letrero();
@@ -103,21 +105,21 @@ function portada(){const S=D.sitio,h=$('.nombre');$('.marca').textContent=S.nomb
 
 // la portada cambia sola; tocar una raya elige esa pintura y la deja quieta
 function turnos(){const P=$('.portada'),capas=$('.capas'),fija=$('.capa',capas),obras=D.obras.filter(o=>o.portada&&!o.oculta);if(!obras.length)return;
- const caras=obras.map(o=>o.id==='prado'?fija:null),z=$('.turnos');let i=Math.max(0,obras.findIndex(o=>o.id==='prado')),sola=!calma,vis=true,tm,pide=0;
+ const caras=obras.map(o=>o.id===fija.dataset.id&&!locales[ruta(o.id,'m',o.ext)]?fija:null),z=$('.turnos');let i=0,sola=!calma,vis=true,tm,pide=0;
  const cara=k=>{if(caras[k])return caras[k];const o=obras[k],n=imagen(o,Math.round(Math.max(capas.clientWidth,capas.clientHeight*o.w/o.h)),'');n.loading='eager';n.className='capa fuera';n.style.objectPosition=o.foco||'50% 40%';capas.append(n);return caras[k]=n};
  const marca=()=>[...z.children].forEach((b,k)=>{b.setAttribute('aria-pressed',k===i);b.classList.toggle('corre',k===i&&sola&&vis)});
  const espera=()=>{clearTimeout(tm);if(sola&&vis&&obras.length>1&&!document.hidden){tm=setTimeout(()=>ir((i+1)%obras.length),7000);setTimeout(()=>sola&&vis&&raiz.classList.contains('listo')&&cara((i+1)%obras.length),2500)}marca()};
- const ir=async k=>{const n=cara(k),q=++pide;try{await n.decode()}catch{}if(q!==pide)return;i=k;fija.classList.toggle('fuera',n!==fija);for(const c of caras)c?.classList.toggle('fuera',c!==n);P.classList.toggle('luz',n!==fija);espera()};
+ const ir=async k=>{const n=cara(k),q=++pide;try{await n.decode()}catch{}if(q!==pide)return;i=k;fija.classList.toggle('fuera',n!==fija);for(const c of caras)c?.classList.toggle('fuera',c!==n);espera()};
  if(obras.length>1)obras.forEach((o,k)=>{const b=el('button');di(b,n=>n.setAttribute('aria-label',t('portada',tx(o,'titulo')||t('sint'))));b.onclick=()=>{sola=false;ir(k)};z.append(b)});
- if(!caras.includes(fija))ir(0);else espera();
+ if(caras[0]){fija.style.objectPosition=obras[0].foco||'';espera()}else ir(0);
  new IntersectionObserver(e=>{vis=e[0].isIntersecting;espera()},{threshold:.15}).observe(P);document.addEventListener('visibilitychange',espera)}
 
 let sy=scrollY;addEventListener('scroll',()=>{const y=scrollY;if(Math.abs(y-sy)>6){raiz.classList.toggle('baja',y>sy);sy=y}},{passive:true});
 const elige=()=>{const q=new URLSearchParams(location.search).get('lang');if(T[q])return q;try{if(T[localStorage.idioma])return localStorage.idioma}catch{}return(navigator.languages||[navigator.language]).some(x=>/^es/i.test(x))?'es':'en'};
-L=elige();raiz.lang=L;D=await datos();idioma();portada();menu();secciones();
+L=elige();raiz.lang=L;D=await datos();idioma();portada();menu();claro();secciones();
 const suya=o=>ver(D.obras.filter(x=>x.sec===o.sec&&!x.oculta),o);
 // un dibujo compartido abre directo
 {const id=new URLSearchParams(location.search).get('d'),o=id&&D.obras.find(x=>x.id===id&&!x.oculta);if(o){history.replaceState(null,'',location.pathname);suya(o)}}
 // proteger los dibujos: sin menú de guardar, sin arrastrar, sin seleccionar
-for(const k of['contextmenu','dragstart','selectstart'])document.addEventListener(k,e=>{if(e.target.closest?.('.marco,.telon,.visor,.portada,.cierre,.asoma')||/^(IMG|VIDEO)$/.test(e.target.nodeName))e.preventDefault()});
+for(const k of['contextmenu','dragstart','selectstart'])document.addEventListener(k,e=>{if(e.target.closest?.('.marco,.telon,.visor,.portada,.cierre,.asoma,.claro-b')||/^(IMG|VIDEO)$/.test(e.target.nodeName))e.preventDefault()});
 if(location.hash.length>1)requestAnimationFrame(()=>document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({behavior:'instant'}));
