@@ -3,7 +3,7 @@
  "sitio": {
   "nombre": "basaltino",
   "intro": "Ilustración, fan art y diseño.",
-  "sobre": "Soy Basaltino. Dibujo en digital y a veces en tradicional. También soy diseñador, certificado en Photoshop.",
+  "sobre": "Soy Basaltino o bslt. Dibujo en digital y a veces en tradicional. También soy diseñador, certificado en Photoshop.",
   "enlaces": [
    {
     "texto": "Pinterest",
@@ -11,7 +11,7 @@
    }
   ],
   "intro_en": "Illustration, fan art and design.",
-  "sobre_en": "I'm Basaltino. I draw digitally and sometimes traditionally. I'm also a designer, certified in Photoshop.",
+  "sobre_en": "I'm Basaltino or bslt, I draw digitally and sometimes traditionally. I'm also a designer, certified in Photoshop.",
   "aviso": "Esta web sigue en proceso",
   "aviso_en": "This site is still in the works"
  },
@@ -631,5 +631,5 @@
    "c": "#eeeeee"
   }
  ],
- "rev": 1798603786733
+ "rev": 1798603988340
 }
