@@ -12,8 +12,8 @@
   ],
   "intro_en": "Illustration, fan art and design.",
   "sobre_en": "I'm Basaltino or bslt, I draw digitally and sometimes traditionally. I'm also a designer, certified in Photoshop.",
-  "aviso": "Esta web sigue en proceso",
-  "aviso_en": "This site is still in the works"
+  "aviso": "Esta web sigue en proceso.",
+  "aviso_en": "This site is still in the works."
  },
  "secciones": [
   {
@@ -105,14 +105,15 @@
   {
    "id": "prado",
    "sec": "color",
-   "titulo": "Corriendo",
-   "desc": "",
-   "titulo_en": "Running",
+   "titulo": "X",
+   "desc": "una vaina random",
+   "titulo_en": "X",
    "w": 1920,
    "h": 1080,
    "ext": "webp",
    "c": "#69916a",
-   "v": "#498639"
+   "v": "#498639",
+   "desc_en": "some random personal project"
   },
   {
    "id": "canal",
@@ -181,7 +182,7 @@
   },
   {
    "id": "fuego",
-   "sec": "color",
+   "sec": "fanart",
    "titulo": "Flowery",
    "desc": "",
    "w": 2048,
@@ -635,5 +636,5 @@
    "proceso": true
   }
  ],
- "rev": 1798604156149
+ "rev": 1798609800843
 }
