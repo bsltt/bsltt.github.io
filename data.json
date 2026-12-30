@@ -79,7 +79,7 @@
    "id": "tambor",
    "sec": "color",
    "titulo": "Tambor",
-   "desc": "",
+   "desc": "un experimento de un dibujo dominicano",
    "titulo_en": "Drum",
    "fecha": "2026-09",
    "w": 2400,
@@ -87,9 +87,9 @@
    "ext": "webp",
    "c": "#897234",
    "v": "#d65d33",
-   "portada": true,
    "foco": "70% 40%",
-   "proceso": true
+   "proceso": true,
+   "desc_en": "some dominican drawing experiment"
   },
   {
    "id": "ventana",
@@ -409,10 +409,10 @@
   {
    "id": "cuaderno",
    "sec": "diseno",
-   "titulo": "Página a lápiz",
-   "desc": "Primero a lápiz, después color.",
-   "titulo_en": "Pencil page",
-   "desc_en": "Pencil first, color after.",
+   "titulo": "",
+   "desc": "",
+   "titulo_en": "",
+   "desc_en": "",
    "fecha": "2026-11",
    "w": 1920,
    "h": 2400,
@@ -434,10 +434,10 @@
   {
    "id": "sora",
    "sec": "diseno",
-   "titulo": "Sora en el cielo",
-   "titulo_en": "Sora in the sky",
-   "desc": "Composición en Photoshop. El dibujo de Sora es arte oficial de Kingdom Hearts.",
-   "desc_en": "Photoshop composition. The Sora drawing is official Kingdom Hearts art.",
+   "titulo": "Sora",
+   "titulo_en": "Sora",
+   "desc": "Un diseño de Sora",
+   "desc_en": "A sora design, love it",
    "fecha": "2026-10",
    "w": 1920,
    "h": 1080,
@@ -448,13 +448,14 @@
    "id": "payasas",
    "sec": "sketches",
    "titulo": "Payasas",
-   "desc": "",
+   "desc": "Se me olvido sus nombres",
    "titulo_en": "Clowns",
    "fecha": "2026-10",
    "w": 2400,
    "h": 1600,
    "ext": "webp",
-   "c": "#d0d0d0"
+   "c": "#d0d0d0",
+   "desc_en": "Forgot their names"
   },
   {
    "id": "cartas",
@@ -540,7 +541,7 @@
   },
   {
    "id": "pagina",
-   "sec": "cajon",
+   "sec": "sketches",
    "titulo": "",
    "desc": "",
    "fecha": "2026-12",
@@ -586,7 +587,7 @@
   },
   {
    "id": "kirby",
-   "sec": "cajon",
+   "sec": "sketches",
    "titulo": "Kirby",
    "desc": "",
    "fecha": "2026-11",
@@ -630,5 +631,5 @@
    "c": "#eeeeee"
   }
  ],
- "rev": 1798603554566
+ "rev": 1798603786733
 }
