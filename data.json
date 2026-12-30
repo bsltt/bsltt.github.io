@@ -92,7 +92,8 @@
    "c": "#897234",
    "v": "#d65d33",
    "portada": true,
-   "foco": "70% 40%"
+   "foco": "70% 40%",
+   "proceso": true
   },
   {
    "id": "ventana",
@@ -178,18 +179,20 @@
    "h": 2000,
    "ext": "webp",
    "c": "#a2a2a3",
-   "v": "#f3dfd8"
+   "v": "#f3dfd8",
+   "oculta": true
   },
   {
    "id": "fuego",
    "sec": "color",
-   "titulo": "",
+   "titulo": "Flowery",
    "desc": "",
    "w": 2048,
    "h": 2048,
    "ext": "webp",
    "c": "#f8e179",
-   "v": "#f5cb11"
+   "v": "#f5cb11",
+   "aprox": true
   },
   {
    "id": "pauline",
@@ -628,5 +631,5 @@
    "c": "#eeeeee"
   }
  ],
- "rev": 1798603331919
+ "rev": 1798603363909
 }
