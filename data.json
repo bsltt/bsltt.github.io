@@ -2,19 +2,15 @@
  "v": 2,
  "sitio": {
   "nombre": "basaltino",
-  "intro": "Ilustración, fan art y diseño. Y Enri, mi personaje.",
+  "intro": "Ilustración, fan art y diseño.",
   "sobre": "Soy Basaltino. Dibujo en digital y a veces en tradicional. También soy diseñador, certificado en Photoshop.",
   "enlaces": [
    {
     "texto": "Pinterest",
     "url": "https://www.pinterest.com/basaltino/"
-   },
-   {
-    "texto": "GitHub",
-    "url": "https://github.com/bsltt"
    }
   ],
-  "intro_en": "Illustration, fan art and design. And Enri, my character.",
+  "intro_en": "Illustration, fan art and design.",
   "sobre_en": "I'm Basaltino. I draw digitally and sometimes traditionally. I'm also a designer, certified in Photoshop.",
   "aviso": "Esta web sigue en proceso",
   "aviso_en": "This site is still in the works"
@@ -377,14 +373,15 @@
    "id": "enri-hoja",
    "sec": "enri",
    "titulo": "Hoja de personaje",
-   "desc": "",
+   "desc": "por un trabajo de la escuela",
    "titulo_en": "Character sheet",
    "w": 2048,
    "h": 2048,
    "ext": "webp",
    "c": "#fbddc1",
    "v": "#fcdec1",
-   "proceso": true
+   "proceso": true,
+   "desc_en": "for school project"
   },
   {
    "id": "enri-perfil",
@@ -481,18 +478,20 @@
    "w": 1950,
    "h": 1775,
    "ext": "webp",
-   "c": "#eaeeea"
+   "c": "#eaeeea",
+   "proceso": true
   },
   {
    "id": "globo",
    "sec": "sketches",
-   "titulo": "",
+   "titulo": "Kris",
    "desc": "",
    "fecha": "2026-09",
    "w": 2000,
    "h": 2000,
    "ext": "webp",
-   "c": "#e7e7e7"
+   "c": "#e7e7e7",
+   "titulo_en": "Kris"
   },
   {
    "id": "capucha",
@@ -631,5 +630,5 @@
    "c": "#eeeeee"
   }
  ],
- "rev": 1798603363909
+ "rev": 1798603554566
 }
