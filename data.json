@@ -136,7 +136,8 @@
    "h": 1697,
    "ext": "webp",
    "c": "#a4b289",
-   "v": "#84ea65"
+   "v": "#84ea65",
+   "portada": true
   },
   {
    "id": "nenufares",
@@ -455,7 +456,8 @@
    "h": 1600,
    "ext": "webp",
    "c": "#d0d0d0",
-   "desc_en": "Forgot their names"
+   "desc_en": "Forgot their names",
+   "portada": true
   },
   {
    "id": "cartas",
@@ -633,5 +635,5 @@
    "proceso": true
   }
  ],
- "rev": 1798604122543
+ "rev": 1798604156149
 }
