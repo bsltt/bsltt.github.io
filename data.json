@@ -213,7 +213,8 @@
    "ext": "webp",
    "c": "#5f5f5f",
    "portada": true,
-   "foco": "52% 50%"
+   "foco": "52% 50%",
+   "proceso": true
   },
   {
    "id": "momo",
@@ -627,5 +628,5 @@
    "c": "#eeeeee"
   }
  ],
- "rev": 1798603322706
+ "rev": 1798603331919
 }
