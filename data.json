@@ -399,7 +399,7 @@
    "titulo": "Regalo",
    "desc": "No lo dibujé yo. Me lo hizo alguien en Roblox, no sé quién es, pero me encanta.",
    "titulo_en": "Gift",
-   "desc_en": "I didn't draw this one. Someone on Roblox made it for me. I don't know who, but I love it.",
+   "desc_en": "I didn't draw this one. Someone on Roblox made it for me. Idk who, but I love it.",
    "w": 2000,
    "h": 2000,
    "ext": "webp",
@@ -627,5 +627,5 @@
    "c": "#eeeeee"
   }
  ],
- "rev": 1798255117818
+ "rev": 1798603322706
 }
