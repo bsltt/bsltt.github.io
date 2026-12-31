@@ -1,8 +1,12 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
 <title>Editar mi galería</title><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self';img-src 'self' blob: data:;media-src 'self' blob:;style-src 'self' 'unsafe-inline';connect-src 'self' https://api.github.com;base-uri 'none';form-action 'none'">
-<meta name="theme-color" content="#ededec"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="../assets/icono.png"><link rel="apple-touch-icon" href="../assets/icono.png">
+<meta name="theme-color" content="#f5f5f4"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="../assets/icono.png"><link rel="apple-touch-icon" href="../assets/icono.png">
 <link rel="stylesheet" href="editar.css"><script type="module" src="editar.js"></script></head>
-<body><main id="app"></main><dialog id="hoja"></dialog><div id="barra" inert><p role="status"></p><button class="suave" id="descartar">Descartar</button><button class="fuerte" id="publicar">Publicar</button></div><div id="aviso" role="status"></div></body></html>
+<body><main id="app"></main>
+<header id="tope"><button class="ic" id="des" aria-label="Deshacer" title="Deshacer"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5 4 9l4 4M4 9h10a5.5 5.5 0 0 1 0 11h-3"/></svg></button><button class="ic" id="reh" aria-label="Rehacer" title="Rehacer"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m16 5 4 4-4 4M20 9H10a5.5 5.5 0 0 0 0 11h3"/></svg></button><span></span><button class="ic" id="disp"></button><button class="ic" id="elige" aria-label="Elegir varios" title="Elegir varios"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7l2 2 4-4M4 17l2 2 4-4M14 7h6M14 17h6"/></svg></button><button class="ic" id="menu" aria-label="Más" title="Más"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3.4"/></svg></button><button class="fuerte" id="publicar">Publicar</button></header>
+<div id="lienzo"><div id="pagina"><iframe id="web" title="Tu web"></iframe><div id="guia" hidden></div><div id="guiah" hidden></div><div id="marca" hidden><i></i></div><div id="mando" role="toolbar" aria-label="Texto elegido" hidden></div></div><div id="dib"><div><div id="busca"></div><button id="ideas" hidden><b></b><span>Ver</span></button><div id="todas"></div></div></div></div>
+<footer id="pie"><div id="vistas" role="group" aria-label="Vista"><button data-v="pagina">Página</button><button data-v="dibujos">Dibujos</button></div><button class="ic" id="mas" aria-label="Agregar" title="Agregar"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><div id="lote"></div></footer>
+<div id="velo"></div><dialog id="hoja"></dialog><div id="aviso" role="status"></div></body></html>
