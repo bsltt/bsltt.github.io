@@ -13,7 +13,16 @@
   "intro_en": "Illustration, fan art and design.",
   "sobre_en": "I'm Basaltino or bslt, I draw digitally and sometimes traditionally. I'm also a designer, certified in Photoshop.",
   "aviso": "Esta web sigue en proceso.",
-  "aviso_en": "This site is still in the works."
+  "aviso_en": "This site is still in the works.",
+  "lugar": {
+   "nombre": {
+    "cel": [
+     0.17,
+     1.4,
+     1
+    ]
+   }
+  }
  },
  "secciones": [
   {
@@ -72,6 +81,14 @@
    "abierta": false,
    "tema": "claro",
    "cajon": true
+  },
+  {
+   "id": "claro",
+   "mundo": true,
+   "titulo": "Galería 3D",
+   "titulo_en": "3D gallery",
+   "texto": "Camina entre mis dibujos",
+   "texto_en": "Walk among my drawings"
   }
  ],
  "obras": [
@@ -138,7 +155,8 @@
    "ext": "webp",
    "c": "#a4b289",
    "v": "#84ea65",
-   "portada": true
+   "portada": true,
+   "foco": "52% 48%"
   },
   {
    "id": "nenufares",
@@ -268,7 +286,8 @@
    "w": 960,
    "h": 540,
    "ext": "webp",
-   "c": "#7b8487"
+   "c": "#7b8487",
+   "grande": true
   },
   {
    "id": "coyote",
@@ -344,7 +363,8 @@
    "c": "#bcbcbc",
    "grande": true,
    "portada": true,
-   "proceso": true
+   "proceso": true,
+   "foco": "51% 54%"
   },
   {
    "id": "enri-gorro",
@@ -458,7 +478,8 @@
    "ext": "webp",
    "c": "#d0d0d0",
    "desc_en": "Forgot their names",
-   "portada": true
+   "portada": true,
+   "foco": "55% 48%"
   },
   {
    "id": "cartas",
@@ -636,5 +657,5 @@
    "proceso": true
   }
  ],
- "rev": 1798609800843
+ "rev": 1798715862407
 }
